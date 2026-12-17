@@ -56,6 +56,8 @@ copy("presentation/CyberLab_Presentation.pptx", "06_Presentation/CyberLab_Presen
 copy("presentation/speaker_notes.md", "06_Presentation/speaker_notes.md")
 copy("presentation/TA_Script_02_Wireshark.md", "06_Presentation/TA_Script_02_Wireshark.md")
 copy("presentation/TA_Script_02_Wireshark_Short.md", "06_Presentation/TA_Script_02_Wireshark_Short.md")
+copy("presentation/TA_Script_03_OpenVAS_Part1.md", "06_Presentation/TA_Script_03_OpenVAS_Part1.md")
+copy("presentation/TA_Script_03_OpenVAS_Part2.md", "06_Presentation/TA_Script_03_OpenVAS_Part2.md")
 copy("presentation/slides.html", "06_Presentation/slides.html")
 copy("presentation/png", "06_Presentation/png")
 
