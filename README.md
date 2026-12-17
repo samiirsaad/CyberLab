@@ -198,7 +198,7 @@ deliverables/
 │                     msf_tmux_pane.txt · msf_vsftpd2.log · msf_terminal.png
 ├── 05_Final_Report/  CyberLab_Report.pdf
 │                     interactive/index.html + assets/
-├── 06_Presentation/  CyberLab_Presentation.pptx · speaker_notes.md
+├── 06_Presentation/  CyberLab_Presentation.pptx · speaker_notes.md · TA_Script_02_Wireshark.md
 │                     slides.html · png/ (20 شريحة)
 ├── 07_Scripts/       سكربتات إعادة التوليد وملفات rc
 └── 08_Live_Platform/ start_live_demo.sh · LIVE_DEMO.md · platform/ (server.py · templates · static · README)
@@ -209,6 +209,7 @@ deliverables/
 | `05_Final_Report/CyberLab_Report.pdf` | التقرير النهائي الكامل — 15 صفحة A4 |
 | `05_Final_Report/interactive/index.html` | التقرير التفاعلي (بيانات حقيقية، فلاتر، رسوم) |
 | `06_Presentation/CyberLab_Presentation.pptx` | 20 شريحة 16:9 مع ملاحظات متحدث عربية |
+| `06_Presentation/TA_Script_02_Wireshark.md` | سكربت عرض عامي مصري لمرحلة Wireshark أمام المعيدة (تكملة بعد Nmap) |
 | `03_OpenVAS/OpenVAS_Report.pdf` | تقرير الثغرات التفصيلي — 11 صفحة |
 | `01_Nmap/Nmap_Report.pdf` | تقرير مرحلة Nmap المستقل — 3 صفحات |
 | `02_Wireshark/Wireshark_Report.pdf` | تقرير مرحلة Wireshark المستقل — 3 صفحات |
